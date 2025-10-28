@@ -1,0 +1,50 @@
+.benefits {
+  background: var(--white);
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--text-light);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.benefitCard {
+  text-align: center;
+  border: 1px solid rgba(0, 102, 204, 0.1);
+  transition: all 0.3s ease;
+}
+
+.benefitCard:hover {
+  border-color: var(--primary-color);
+  background: linear-gradient(135deg, rgba(0, 102, 204, 0.02) 0%, rgba(0, 180, 216, 0.02) 100%);
+}
+
+.benefitIcon {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  animation: float 3s ease-in-out infinite;
+}
+
+.benefitTitle {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+}
+
+.benefitDescription {
+  color: var(--text-light);
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .benefitIcon {
+    font-size: 3rem;
+  }
+
+  .benefitTitle {
+    font-size: 1.25rem;
+  }
+}
