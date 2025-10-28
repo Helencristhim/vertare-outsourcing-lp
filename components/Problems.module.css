@@ -1,0 +1,129 @@
+.problems {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+}
+
+.problemsContent {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.3;
+  margin-bottom: 2rem;
+  color: var(--text-dark);
+}
+
+.highlight {
+  color: var(--success);
+  font-weight: 800;
+}
+
+.highlightDanger {
+  color: var(--accent);
+  font-weight: 800;
+  position: relative;
+}
+
+.highlightDanger::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent);
+}
+
+.description {
+  font-size: 1.25rem;
+  color: var(--text-light);
+  line-height: 1.7;
+  margin-bottom: 3rem;
+}
+
+.problemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: left;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+.problemItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--white);
+  border-radius: 12px;
+  border-left: 4px solid var(--accent);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+}
+
+.problemItem:hover {
+  transform: translateX(8px);
+  box-shadow: var(--shadow-md);
+}
+
+.redIcon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.problemText {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.impactBox {
+  background: var(--gradient-dark);
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  margin-top: 3rem;
+}
+
+.impactText {
+  font-size: 1.5rem;
+  line-height: 1.6;
+  color: var(--white);
+  margin: 0;
+  font-weight: 400;
+}
+
+.impactText strong {
+  font-weight: 700;
+  color: #00b4d8;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 1.75rem;
+  }
+
+  .description {
+    font-size: 1.125rem;
+  }
+
+  .problemText {
+    font-size: 1rem;
+  }
+
+  .impactBox {
+    padding: 2rem;
+  }
+
+  .impactText {
+    font-size: 1.25rem;
+  }
+
+  .problemItem {
+    padding: 1.25rem;
+  }
+}

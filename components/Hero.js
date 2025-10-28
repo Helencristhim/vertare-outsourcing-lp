@@ -14,38 +14,32 @@ export default function Hero() {
     <section className={styles.hero}>
       <div className={`container ${styles.heroContainer}`}>
         <div className={styles.heroContent}>
-          <div className={styles.badge}>
-            Soluções Profissionais de TI
-          </div>
           <h1 className={styles.heroTitle}>
-            Potencialize seu Time com
-            <span className="text-gradient"> Outsourcing de TI</span>
+            Transforme sua TI em um <span className="text-gradient">motor de crescimento</span>, não em um centro de custo
           </h1>
           <p className={styles.heroDescription}>
-            Profissionais altamente qualificados alocados em sua operação.
-            Reduza custos, otimize recursos e foque no crescimento do seu negócio.
+            Terceirize sua operação de TI com uma equipe especializada, custo previsível, segurança total e resultado comprovado desde o primeiro mês.
           </p>
+
+          <div className={styles.authorityBullets}>
+            <div className={styles.bulletItem}>
+              <span className={styles.checkIcon}>✔</span>
+              <span>Redução média de custos em até 30%</span>
+            </div>
+            <div className={styles.bulletItem}>
+              <span className={styles.checkIcon}>✔</span>
+              <span>Monitoramento 24h / 7 dias por semana</span>
+            </div>
+            <div className={styles.bulletItem}>
+              <span className={styles.checkIcon}>✔</span>
+              <span>Transição sem riscos e sem interrupções</span>
+            </div>
+          </div>
+
           <div className={styles.heroButtons}>
             <button onClick={scrollToContact} className="btn btn-primary btn-large">
-              Solicitar Proposta
+              🔥 Quero um diagnóstico gratuito
             </button>
-            <button onClick={() => document.getElementById('servicos')?.scrollIntoView({ behavior: 'smooth' })} className="btn btn-secondary btn-large">
-              Conheça os Serviços
-            </button>
-          </div>
-          <div className={styles.heroStats}>
-            <div className={styles.stat}>
-              <span className={styles.statNumber}>15+</span>
-              <span className={styles.statLabel}>Anos de Experiência</span>
-            </div>
-            <div className={styles.stat}>
-              <span className={styles.statNumber}>500+</span>
-              <span className={styles.statLabel}>Projetos Entregues</span>
-            </div>
-            <div className={styles.stat}>
-              <span className={styles.statNumber}>98%</span>
-              <span className={styles.statLabel}>Satisfação dos Clientes</span>
-            </div>
           </div>
         </div>
         <div className={styles.heroImage}>

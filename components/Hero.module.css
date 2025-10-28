@@ -64,34 +64,30 @@
   flex-wrap: wrap;
 }
 
-.heroStats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-  padding-top: 2rem;
-  border-top: 1px solid rgba(0, 0, 0, 0.1);
-}
-
-.stat {
+.authorityBullets {
   display: flex;
   flex-direction: column;
+  gap: 1rem;
+  margin: 2rem 0;
+  padding: 2rem;
+  background: rgba(0, 102, 204, 0.05);
+  border-radius: 12px;
+  border-left: 4px solid var(--primary-color);
 }
 
-.statNumber {
-  font-size: 2.5rem;
-  font-weight: 800;
-  background: var(--gradient-primary);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  line-height: 1;
-  margin-bottom: 0.5rem;
-}
-
-.statLabel {
-  font-size: 0.875rem;
-  color: var(--text-light);
+.bulletItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.125rem;
   font-weight: 500;
+  color: var(--text-dark);
+}
+
+.checkIcon {
+  font-size: 1.5rem;
+  color: var(--success);
+  flex-shrink: 0;
 }
 
 .heroImage {
@@ -202,11 +198,6 @@
   .mainVisual {
     width: 300px;
     height: 300px;
-  }
-
-  .heroStats {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
   }
 }
 

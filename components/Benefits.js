@@ -3,34 +3,40 @@ import styles from './Benefits.module.css'
 export default function Benefits() {
   const benefits = [
     {
+      icon: '📈',
+      category: 'Crescimento e Performance',
+      items: [
+        'Redução de falhas e interrupções operacionais',
+        'Ganho de produtividade em toda a empresa',
+        'TI alinhada com o planejamento de expansão'
+      ]
+    },
+    {
+      icon: '🛡️',
+      category: 'Segurança e Governança',
+      items: [
+        'Conformidade com LGPD e normas de proteção de dados',
+        'Proteção contínua contra ataques e vazamentos',
+        'Backups automáticos e recuperação imediata'
+      ]
+    },
+    {
       icon: '💰',
-      title: 'Redução de Custos',
-      description: 'Economia de até 40% nos custos operacionais, eliminando despesas com contratação, treinamento e infraestrutura.'
+      category: 'Eficiência Financeira',
+      items: [
+        'Custo fixo e previsível',
+        'Eliminação de gastos com contratação, treinamentos e desligamentos',
+        'ROI imediato com redução de custos ocultos'
+      ]
     },
     {
       icon: '🎯',
-      title: 'Foco no Core Business',
-      description: 'Libere sua equipe para focar nas atividades estratégicas enquanto cuidamos da infraestrutura de TI.'
-    },
-    {
-      icon: '🚀',
-      title: 'Agilidade e Escalabilidade',
-      description: 'Rapidez na alocação de profissionais e flexibilidade para escalar recursos conforme sua demanda.'
-    },
-    {
-      icon: '⭐',
-      title: 'Expertise Especializada',
-      description: 'Acesso a profissionais altamente qualificados e atualizados com as últimas tecnologias do mercado.'
-    },
-    {
-      icon: '🔧',
-      title: 'Gestão Simplificada',
-      description: 'Redução da complexidade administrativa e operacional da gestão de equipes de TI.'
-    },
-    {
-      icon: '📊',
-      title: 'Resultados Mensuráveis',
-      description: 'KPIs e métricas claras para acompanhamento da performance e retorno sobre investimento.'
+      category: 'Gestão Estratégica',
+      items: [
+        'Relatórios gerenciais com métricas claras',
+        'SLA garantido e atendimento humanizado',
+        'Transição protegida, sem impacto nas operações'
+      ]
     }
   ]
 
@@ -38,18 +44,26 @@ export default function Benefits() {
     <section id="beneficios" className={`section ${styles.benefits}`}>
       <div className="container">
         <div className="text-center mb-3">
-          <h2>Por que escolher Outsourcing?</h2>
-          <p className={styles.subtitle}>
-            Transforme sua operação de TI com benefícios tangíveis e imediatos
-          </p>
+          <h2 className={styles.mainTitle}>
+            O que muda quando a TI deixa de ser um custo e se torna uma <span className="text-gradient">alavanca estratégica</span>
+          </h2>
         </div>
 
-        <div className="grid grid-3">
+        <div className={styles.benefitsGrid}>
           {benefits.map((benefit, index) => (
-            <div key={index} className={`card ${styles.benefitCard}`}>
-              <div className={styles.benefitIcon}>{benefit.icon}</div>
-              <h3 className={styles.benefitTitle}>{benefit.title}</h3>
-              <p className={styles.benefitDescription}>{benefit.description}</p>
+            <div key={index} className={styles.benefitCard}>
+              <div className={styles.benefitHeader}>
+                <div className={styles.benefitIcon}>{benefit.icon}</div>
+                <h3 className={styles.benefitCategory}>{benefit.category}</h3>
+              </div>
+              <ul className={styles.benefitList}>
+                {benefit.items.map((item, idx) => (
+                  <li key={idx} className={styles.benefitItem}>
+                    <span className={styles.checkIcon}>✓</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
           ))}
         </div>

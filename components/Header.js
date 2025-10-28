@@ -42,20 +42,20 @@ export default function Header() {
         </button>
 
         <nav className={`${styles.nav} ${isMobileMenuOpen ? styles.navOpen : ''}`}>
+          <button onClick={() => scrollToSection('problemas')} className={styles.navLink}>
+            O Problema
+          </button>
+          <button onClick={() => scrollToSection('solucao')} className={styles.navLink}>
+            A Solução
+          </button>
           <button onClick={() => scrollToSection('beneficios')} className={styles.navLink}>
             Benefícios
           </button>
-          <button onClick={() => scrollToSection('servicos')} className={styles.navLink}>
-            Serviços
-          </button>
-          <button onClick={() => scrollToSection('diferenciais')} className={styles.navLink}>
-            Diferenciais
-          </button>
-          <button onClick={() => scrollToSection('contato')} className={styles.navLink}>
-            Contato
+          <button onClick={() => scrollToSection('cases')} className={styles.navLink}>
+            Cases
           </button>
           <button onClick={() => scrollToSection('contato')} className={`btn btn-primary ${styles.ctaBtn}`}>
-            Fale Conosco
+            🔥 Diagnóstico Gratuito
           </button>
         </nav>
       </div>

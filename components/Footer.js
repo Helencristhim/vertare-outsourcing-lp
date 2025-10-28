@@ -18,24 +18,27 @@ export default function Footer() {
           </div>
 
           <div className={styles.footerSection}>
-            <h4 className={styles.footerTitle}>Serviços</h4>
+            <h4 className={styles.footerTitle}>Navegação</h4>
             <ul className={styles.footerLinks}>
-              <li><a href="#servicos">Desenvolvedores</a></li>
-              <li><a href="#servicos">Especialistas Cloud</a></li>
-              <li><a href="#servicos">Segurança da Informação</a></li>
-              <li><a href="#servicos">Infraestrutura</a></li>
-              <li><a href="#servicos">Dados e Analytics</a></li>
+              <li><a href="#problemas">O Problema</a></li>
+              <li><a href="#solucao">A Solução</a></li>
+              <li><a href="#beneficios">Benefícios</a></li>
+              <li><a href="#diferenciais">Diferenciais</a></li>
+              <li><a href="#cases">Cases de Sucesso</a></li>
+              <li><a href="#como-funciona">Como Funciona</a></li>
             </ul>
           </div>
 
           <div className={styles.footerSection}>
-            <h4 className={styles.footerTitle}>Empresa</h4>
-            <ul className={styles.footerLinks}>
-              <li><a href="#beneficios">Benefícios</a></li>
-              <li><a href="#diferenciais">Diferenciais</a></li>
-              <li><a href="#contato">Contato</a></li>
-              <li><a href="https://www.vertare.com.br" target="_blank" rel="noopener noreferrer">Site Institucional</a></li>
-            </ul>
+            <h4 className={styles.footerTitle}>Certificações</h4>
+            <div className={styles.certifications}>
+              <div className={styles.certBadge}>Microsoft AI Cloud Partner</div>
+              <div className={styles.certBadge}>ISO 27001</div>
+              <div className={styles.certBadge}>LGPD Compliant</div>
+            </div>
+            <p className={styles.authority}>
+              12 anos acelerando empresas com TI estratégica
+            </p>
           </div>
 
           <div className={styles.footerSection}>
